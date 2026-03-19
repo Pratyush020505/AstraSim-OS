@@ -1,0 +1,9 @@
+# Ignore the executable
+*.exe
+
+# Ignore the "Auto" generated data
+data/*.csv
+logs/*.bin
+
+# Ignore temporary VS Code files
+.vscode/
